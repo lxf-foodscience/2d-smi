@@ -1,0 +1,9 @@
+train: /root/Yolov11/mydata/dataSet_path/train.txt
+val: /root/Yolov11/mydata/dataSet_path/val.txt
+test: /root/Yolov11/mydata/dataSet_path/test.txt
+
+# number of classes
+nc: 4
+
+# class names
+names: ["SG", "SR", "BG", "BR"]
